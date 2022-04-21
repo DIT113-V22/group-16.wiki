@@ -1,6 +1,6 @@
 <h1>Milestone 2: Manual control</h1>
 <h2>Description</h2>
-<p>User will be able to manually control the car with a control pad or keyboard from computer.</p>
+<p>User will be able to manually control the car with a control pad in the mobile app.</p>
 <h2>Functional Requirements</h2>
 <ol>
 <li>The car must be able to accelerate when accelerate button is pressed</li>
