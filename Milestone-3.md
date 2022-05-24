@@ -13,3 +13,8 @@
 <li>The delay of live stream should be less than 1s</li>
 <li>The live streaming quality should be above 480p</li>
 </ol>
+<h2>User Story</h2>
+<ol>
+<li>As a user I want to use a good quality camera to see the surroundings around the car<li>
+</ol>
+<h2>Scenario</h2>
