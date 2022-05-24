@@ -12,7 +12,9 @@
 <ol>
 <li>The car must be able to detect the obstacles surrounding it in less than 1 second.</li>
 <h2>User Stories</h2>
+<ol>
 <li>As a user, I want my car to detect the objects around me and stops in a certain range so that the crashes are prevented.</li>
 <li>As a user, I want obstacle avoidance function to work within a good range so that car does not stop when there is no danger of having a crash</li>
+</ol>
 <h2>Scenario</h2>
 <p>The driver drives his car manually. However, the driver does not see another car that the car is going to the same direction of. The obstacle avoidance feature detects the other car and automatically stops the car, potentially preventing a crash.  </p>
