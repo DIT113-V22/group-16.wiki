@@ -11,3 +11,4 @@
 <h2>Non-functional Requirement</h2>
 <ol>
 <li>The car must be able to detect the obstacles surrounding it in less than 1 second.</li>
+<h2>Scenario</h2>
