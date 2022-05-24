@@ -1,6 +1,6 @@
 <h1>Milestone 3: Video Streaming</h1>
 <h2>Description</h2>
-<p>The control application will be able to see the video stream from an attached camera on the smart car. This allow the user to track the car's front side and control it better.</p>
+<p>In the automotive industry, the video streaming gets more popular since it aims to increase the safety and give a better driving experience to the user. The control application will be able to see the video stream from an attached camera on the smart car. This allow the user to track the car's front side and control it better. Overall, the user will have a better idea where the car is going and would be able to see surroundings clearly.</p>
 <h2>Functional Requirements</h2>
 <ol>
 <li>The video camera must be able to record video and send it to the system in real time</li>
