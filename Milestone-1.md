@@ -11,6 +11,7 @@
 <h2>Non-functional Requirement</h2>
 <ol>
 <li>The car must be able to detect the obstacles surrounding it in less than 1 second.</li>
+</ol>
 <h2>User Stories</h2>
 <ol>
 <li>As a user, I want my car to detect the objects around me and stops in a certain range so that the crashes are prevented.</li>
