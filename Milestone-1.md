@@ -1,7 +1,7 @@
 
 <h1>Milestone 1: Obstacle avoidance</h1>
 <h2>Description:</h2>
-<p>The car is able to detect the obstacles around it using sensors and position itself accordingly. We used this function in manual control and cruise control to make sure user will not crash on the obstacles. In cruise control, car will automatically stop and go back.</p>
+<p>The car is able to detect the obstacles around it using sensors and position itself accordingly. We used this function in manual control and cruise control to make sure user will not crash on the obstacles. In cruise control, car will automatically stop and go back when it detects an obstacle within the range of 3 meters.</p>
 <h2>Functional Requirement</h2>
 <ol>
 <li>The sensors must be able to detect obstacles close to it( less than 3m range) </li>
