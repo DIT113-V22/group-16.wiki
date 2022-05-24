@@ -4,3 +4,5 @@ To see the README file you can click on this [README](https://github.com/DIT113-
 
 ## Features
 [Obstacle Avoidance](https://github.com/DIT113-V22/group-16/wiki/Milestone-1#milestone-1-obstacle-avoidance)
+[Manual Control](https://github.com/DIT113-V22/group-16/wiki/Milestone-2#milestone-2-manual-control)
+[Video Stream](https://github.com/DIT113-V22/group-16/wiki/Milestone-3#milestone-3-video-streaming)
