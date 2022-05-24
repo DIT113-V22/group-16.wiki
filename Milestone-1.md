@@ -8,6 +8,7 @@
 <li>The system can overwrite manual control and stop if it would crash into obstacles </li>
 <li>The system can notify the user about obstacles that are currently close to the car (less than 1m range). </li>
 </ol>
+
 <h2>Non-functional Requirement</h2>
 <ol>
 <li>The car must be able to detect the obstacles surrounding it in less than 1 second.</li>
