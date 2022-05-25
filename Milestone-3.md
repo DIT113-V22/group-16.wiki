@@ -8,7 +8,7 @@
 <li>The user must be able to see the live stream in real time from the control app.</li>
 
 </ol>
-<h2>Nonfunctional Requirements</h2>
+<h2>Non-functional Requirements</h2>
 <ol>
 <li>The delay of live stream should be less than 1s</li>
 <li>The live streaming quality should be above 480p</li>
@@ -22,3 +22,23 @@
 <p>While driving the car, the driver did not get the best vision. So the driver uses the camera to see the surroundings better</p>
 
 <h1>Milestone 3: The App</h1>
+<h2>Description</h2>
+<p>In this project we decided to make an android app to control the car. This help aims to provide a remote control the car. Furthermore, it has a camera feature as well.</p>
+<h2>Functional Requirements</h2>
+<ol>
+<li> The app should be able to run in android systems.</li>
+<li> The app should run without any crashes</li>
+<li> The app should not contain any bugs</li>
+</ol>
+<h2>Non-Functional Requirements</h2>
+<ol>
+<li> The app should have an easy to use interface</li>
+</ol>
+<h2> User Story</h2>
+<ol>
+<li>As a user I want to control the car easily through the app</li>
+<li>As a user I want to use a system without any issues</li>
+<li>As a user I want the app to work on different android devices</li>
+</ol>
+<h2>Scenario</h2>
+<p>The user is far away from the car in a parking lot. He/she is not able to go there but wants the car to come around to pick up. The user opens the app and uses remote control and camera to take the car where they are. This way they did not need to go and find their car.</h2>
