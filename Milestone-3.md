@@ -20,3 +20,5 @@
 </ol>
 <h2>Scenario</h2>
 <p>While driving the car, the driver did not get the best vision. So the driver uses the camera to see the surroundings better</p>
+
+<h1>Milestone 3: The App</h1>
