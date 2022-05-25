@@ -15,7 +15,7 @@
 </ol>
 <h2>User Story</h2>
 <ol>
-<li>As a user I want to use a good quality camera to see the surroundings around the car<li>
+<li>As a user I want to use a good quality camera to see the surroundings around the car</li>
 <li>As a user I want a system without lags so that it can be safer</li>
 </ol>
 <h2>Scenario</h2>
