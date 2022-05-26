@@ -20,3 +20,22 @@
 </ol>
 <h2>Scenario</h2>
 <p>The driver enables cruise control but changes his mind and wants to got to a different direction. Then the driver starts to control the car through the app and takes the car to the direction he wants.</p>
+<h1>Obstacle Warning</h1>
+<h2>Description</h2>
+<p>In modern cars, it's common to have a certain system that warns the driver about the car's surroundings to prevent crashes or scratches. As a group we thought it would be good to add a similar feature to the car that we have been working on. We planned to use a progress bar to warn the driver. The system works as the infrared sensor detect the distance for the progress bar and through progress bar the drive can get a warning about the surroundings or obstacles</p>
+<h2>Functional Requirements</h2>
+<ol>
+<li>The progress bar should give an accurate information about the distance between the car and the object</li>
+<li>The progress should not have much delay</li>
+</ol>
+<h2>Non-functional Requirements</h2>
+<ol>
+<li>The progress bar should be easy to see and read</li>
+</ol>
+<h2>User Story</h2>
+<ol>
+<li>As a user I want the system warn me about potential objects around the car</li>
+<li>As a user I want to see accurate progress bar so that I can drive accordingly</li>
+</ol>
+<h2>Scenario</h2>
+<p>The driver wants to park the car manually. The driver checks through camera to see the surroundings. However he/she could not exactly figure out how close the car is to the other cars. The obstacle warning features helps the driver in this case. The progress bar shows the driver how close the car is to the other cars during the parking. In this way it is easier and safer for the driver to park the car.</p>
