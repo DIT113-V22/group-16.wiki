@@ -20,7 +20,7 @@
 </ol>
 <h2>Scenario</h2>
 <p>The driver enables cruise control but changes his mind and wants to got to a different direction. Then the driver starts to control the car through the app and takes the car to the direction he wants.</p>
-<h1>Obstacle Warning</h1>
+<h1>Milestone 2: Obstacle Warning</h1>
 <h2>Description</h2>
 <p>In modern cars, it's common to have a certain system that warns the driver about the car's surroundings to prevent crashes or scratches. As a group we thought it would be good to add a similar feature to the car that we have been working on. We planned to use a progress bar to warn the driver. The system works as the infrared sensor detect the distance for the progress bar and through progress bar the drive can get a warning about the surroundings or obstacles</p>
 <h2>Functional Requirements</h2>
