@@ -39,3 +39,6 @@
 </ol>
 <h2>Scenario</h2>
 <p>The driver wants to park the car manually. The driver checks through camera to see the surroundings. However he/she could not exactly figure out how close the car is to the other cars. The obstacle warning features helps the driver in this case. The progress bar shows the driver how close the car is to the other cars during the parking. In this way it is easier and safer for the driver to park the car.</p>
+<h1>Milestone 2: Cruise Control</h1>
+<h2>Description</h2>
+<p>The cruise control is important part of the autonomous driving feature of the car. It enables the car to drive itself automatically without the help of the driver. In this feature, the ultrasonic sensors detect the obstacles around the car. After the obstacles are detected, the car will change is direction and keep on going</p>
