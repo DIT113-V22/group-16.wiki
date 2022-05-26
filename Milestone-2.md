@@ -42,3 +42,20 @@
 <h1>Milestone 2: Cruise Control</h1>
 <h2>Description</h2>
 <p>The cruise control is important part of the autonomous driving feature of the car. It enables the car to drive itself automatically without the help of the driver. In this feature, the ultrasonic sensors detect the obstacles around the car. After the obstacles are detected, the car will change is direction and keep on going</p>
+<h2>Functional Requirements</h2>
+<ol>
+<li>The car should be able change directions after facing an obstacle</li>
+<li>The sensors should be able to detect the obstacles in a certain range</li>
+</ol>
+<h2>Non-Functional Requirements</h2>
+<ol>
+<li>The sensor should detect the object in short amount of time</li>
+<li>All the obstacles around the care despite their size, should be detected</li>
+</ol>
+<h2>User Story</h2>
+<ol>
+<li> As a user I want to enable cruise control when I am unable to drive the car</li>
+<li> As a user I want to the cruise control function to be safe and accurate</li>
+</ol>
+<h2> Scenario</h2>
+<p>The driver uses the car manually for some time. At certain points he/she realizes that he is distracted and can not drive well. The driver enables the cruise control and the traveling continues</p>
